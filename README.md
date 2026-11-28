@@ -34,10 +34,8 @@ The Iris data set contains the following features:
 
 - Species
 
-The target variable is `species`.
+The target variable is `speech cHEAD
+I see that this project shows how exploratory data analysis and machine learning can classify Iris species based on their measurements.
 
-<<<<<<< HEAD
 I see that this project shows how exploratory data analysis and machine learning can classify Iris species based on their measurements.
-=======
-I see that this project shows how exploratory data analysis and machine learning can classify Iris species based on their measurements.
->>>>>>> 8d11157c3f86aa415194213ae1390689e0aa1632
+
