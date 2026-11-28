@@ -8,7 +8,7 @@ I see that the data set contains measurements such as length, sepal width, petal
 
 # Objectives
 
-- I will. Understand the Iris data set.
+- I will  Understand the Iris data set.
 
 - I will check the Iris data set for missing values and duplicate records.
 
@@ -36,4 +36,8 @@ The Iris data set contains the following features:
 
 The target variable is `species`.
 
+<<<<<<< HEAD
 I see that this project shows how exploratory data analysis and machine learning can classify Iris species based on their measurements.
+=======
+I see that this project shows how exploratory data analysis and machine learning can classify Iris species based on their measurements.
+>>>>>>> 8d11157c3f86aa415194213ae1390689e0aa1632
